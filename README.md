@@ -29,3 +29,6 @@ The baseline, which repeats the last week's average daily increase, beat Prophet
 
 ## How to run
 Open `COVID_19_Analysis.ipynb` in Google Colab, upload `covid_19_clean_complete.csv` in the Files panel, then choose **Run all**.
+
+
+Author: Uzaifa Umair 
